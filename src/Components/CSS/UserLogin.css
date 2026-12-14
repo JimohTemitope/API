@@ -1,0 +1,111 @@
+.createHolder {
+  width: 90%;
+  height: 100%;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.7rem;
+  cursor: pointer;
+  /* padding: 10px; */
+}
+
+.signin {
+  width: 90%;
+  height: 10%;
+  /* background-color: rgb(255, 0, 170); */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #121212;
+  font-size: 19px;
+  font-family: sans-serif;
+}
+
+.closebox {
+  width: 9%;
+  height: 80%;
+  background-color: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  font-size: 20px;
+}
+
+.Signup {
+  width: 90%;
+  height: 15%;
+  background-color: #5433eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-size: 16px;
+  font-family: sans-serif;
+}
+
+.or {
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.EmailHo {
+  width: 90%;
+  height: 15%;
+  /* background-color: #d8d5e6; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #050404;
+  font-size: 26px;
+  font-family: sans-serif;
+  border: 1px solid grey;
+  padding-right: 10px;
+
+  input {
+    height: 50%;
+    width: 90%;
+    padding: 10px;
+    font-size: 15px;
+    /* color: #ffffff; */
+    font-size: 16px;
+    outline: none;
+    border: none;
+    background-color: transparent;
+  }
+}
+
+.checkbox {
+  width: 90%;
+  display: flex;
+  gap: 1rem;
+
+  input {
+    background-color: transparent;
+  }
+}
+
+.twoBoxes {
+  width: 90%;
+  height: 15%;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.box11 {
+  width: 50%;
+  height: 75%;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid gray;
+}

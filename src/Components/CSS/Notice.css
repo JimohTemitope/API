@@ -1,0 +1,106 @@
+.Notice1 {
+  width: 100%;
+  height: 15vh;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  margin-top: 5px;
+}
+
+.Notice2 {
+  width: 99%;
+  height: 13vh;
+  background-color: #f3f3f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  gap: 2.5rem;
+}
+
+.Notice3 {
+  width: 20%;
+  height: 90%;
+  /* background-color: peachpuff; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 2px solid black;
+  gap: 0.8rem;
+  h1 {
+    color: rgb(83, 8, 83);
+    font-size: 40px;
+    display: flex;
+  }
+}
+
+.Notice4 {
+  width: 20%;
+  height: 90%;
+  /* background-color: gray; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 2px solid black;
+  gap: 0.5rem;
+  h1 {
+    color: rgb(83, 8, 83);
+  }
+
+  .notice {
+    width: 90%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.3rem;
+    span {
+      font-size: 15px;
+      display: flex;
+      font-weight: bold;
+      text-align: center;
+    }
+    p {
+      text-align: center;
+    }
+  }
+}
+
+.Notice5 {
+  width: 20%;
+  height: 90%;
+  /* background-color: peachpuff; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-right: 20px;
+  border-right: 2px solid black;
+  gap: 0.8rem;
+  h1 {
+    color: rgb(83, 8, 83);
+    font-size: 30px;
+    display: flex;
+  }
+}
+
+.Notice6 {
+  width: 20%;
+  height: 90%;
+  /* background-color: peachpuff; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-right: 2px solid black;
+  gap: 0.6rem;
+  h1 {
+    color: rgb(83, 8, 83);
+    font-size: 30px;
+    display: flex;
+  }
+
+  .he {
+    color: rgb(83, 8, 83);
+  }
+}

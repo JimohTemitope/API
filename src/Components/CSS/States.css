@@ -1,0 +1,51 @@
+.GeneralStates {
+  width: 99%;
+  height: 100%;
+  background-color: #faf6f1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-radius: 9px;
+  position: relative;
+
+  .x {
+    position: absolute;
+    right: 5px;
+    top: 10px;
+    font-size: 30px;
+    color: black;
+    font-weight: bold;
+  }
+}
+
+.GeneralStates1 {
+  width: 90%;
+  height: 10%;
+  /* background-color: rgb(223, 35, 138); */
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  flex-direction: column;
+
+  p {
+    color: gray;
+  }
+}
+
+.GeneralStates2 {
+  width: 90%;
+  height: 85%;
+  /* background-color: #faf6f1; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 15px;
+  gap: 1rem;
+
+  :hover {
+    border: 2px solid red;
+  }
+}

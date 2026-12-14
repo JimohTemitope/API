@@ -1,0 +1,111 @@
+.work1 {
+  width: 100%;
+  height: 80vh;
+  /* background-color: orange; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.work2 {
+  width: 100%;
+  height: 70vh;
+  /* background-color: purple; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.work3 {
+  width: 100%;
+  height: 20%;
+  /* background-color: pink; */
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 2rem;
+
+  p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    /* font-weight: bold; */
+    gap: 1rem;
+  }
+  .naira {
+    color: red;
+    font-size: 30px;
+    font-weight: lighter;
+  }
+}
+
+.work4 {
+  width: 100%;
+  height: 80%;
+  background-color: #f3f3f3;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  .h3 {
+    font-size: 35px;
+  }
+
+  h1 {
+    font-weight: bold;
+    font-size: 23px;
+  }
+}
+
+.down {
+  width: 100%;
+  height: 60%;
+  /* background-color: rgb(190, 188, 183); */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.do {
+  width: 30%;
+  height: 60%;
+  /* background-color: rgb(110, 78, 17); */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+
+  p {
+    color: red;
+    font-size: 12px;
+    font-weight: bold;
+  }
+
+  .po {
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  span {
+    font-weight: lighter;
+  }
+}
+
+.gift {
+  width: 40px;
+  height: 40px;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  color: red;
+  font-size: 20px;
+}

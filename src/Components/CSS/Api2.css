@@ -1,0 +1,7 @@
+.hold {
+  width: 100%;
+  height: 50vh;
+  background-color: blue;
+  justify-content: center;
+  display: flex;
+}
